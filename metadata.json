@@ -1,0 +1,6 @@
+{
+  "name": "Frontline Tactical FPS",
+  "description": "A fast-paced browser First-Person Shooter built with Three.js featuring tactical movement, gunsmith weapon customization, AI combat bots, and a procedural firing range.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
